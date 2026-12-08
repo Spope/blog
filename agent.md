@@ -2,7 +2,7 @@
 
 ## Stack
 
-- **Hugo** extended, installed via Homebrew locally. CI pins **0.160.0** in `.github/workflows/hugo.yaml`; anything newer works locally.
+- **Hugo**, installed via Homebrew locally (single edition since 0.170, no more *extended* build). CI pins **0.171.2** in `.github/workflows/hugo.yaml`; anything newer works locally.
 - **No theme.** Every template lives in `layouts/` (Hugo 0.146+ folder structure). Ananke was used originally and has been removed entirely.
 - **No dependencies.** Plain CSS and vanilla JS in `static/` — no npm, no CDN libraries. Only external loads: Google Fonts (Inter, JetBrains Mono) and Umami analytics.
 - **Hosting** — GitHub Pages, deployed by pushing to `main`.

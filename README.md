@@ -11,12 +11,12 @@ compiled into a folder of plain HTML/CSS/JS, which GitHub Pages serves.
 
 | Tool | Why | Install |
 |---|---|---|
-| **Hugo extended** | builds the site | `brew install hugo` |
+| **Hugo** | builds the site | `brew install hugo` |
 | exiftool | strips EXIF metadata (GPS, camera) from photos | `brew install exiftool` |
 | ffmpeg | strips metadata from `.mp4` videos | `brew install ffmpeg` |
 
-The *extended* build is required (it is what Homebrew installs by default).
-CI pins Hugo **0.160.0**; anything of that version or newer works locally.
+CI pins Hugo **0.171.2**; anything of that version or newer works locally.
+Since Hugo 0.170 there is a single edition: the *extended* build no longer exists.
 
 No Node, npm or Go dependencies — nothing to `npm install`.
 
