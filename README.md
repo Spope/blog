@@ -15,7 +15,7 @@ compiled into a folder of plain HTML/CSS/JS, which GitHub Pages serves.
 | exiftool | strips EXIF metadata (GPS, camera) from photos | `brew install exiftool` |
 | ffmpeg | strips metadata from `.mp4` videos | `brew install ffmpeg` |
 
-CI pins Hugo **0.171.2**; anything of that version or newer works locally.
+CI pins Hugo **0.172.3**; anything of that version or newer works locally.
 Since Hugo 0.170 there is a single edition: the *extended* build no longer exists.
 
 No Node, npm or Go dependencies — nothing to `npm install`.
@@ -193,7 +193,7 @@ git push origin main
 `.github/workflows/hugo.yaml` then runs on GitHub Actions:
 
 1. checks out the repo,
-2. installs pinned versions of Hugo, Dart Sass, Go and Node,
+2. installs the pinned version of Hugo,
 3. runs `hugo build --gc --minify --baseURL <pages url>`,
 4. uploads `public/` as a Pages artifact,
 5. deploys it to GitHub Pages.
