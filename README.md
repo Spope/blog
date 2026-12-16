@@ -69,6 +69,19 @@ Then open <http://localhost:1313/>. The server watches the files and reloads the
 browser on every save. `-D` (`--buildDrafts`) also renders posts marked
 `draft = true`, which is how a post in progress is previewed.
 
+### On the homelab dev VM
+
+By default Hugo only listens on `127.0.0.1`, which is unreachable from another
+machine. On the `dev` VM, start it listening on all interfaces, with the VM's
+Tailscale IP as base URL so links and live reload point to it:
+
+```bash
+hugo server -D --bind 0.0.0.0 --baseURL http://$(tailscale ip -4)
+```
+
+Then open `http://<tailscale ip>:1313/` on the Mac (`tailscale ip -4` prints the
+IP). The `hugo-dev` alias in `~/.bashrc` on the VM runs this same command.
+
 To reproduce exactly what production will look like (drafts excluded):
 
 ```bash
